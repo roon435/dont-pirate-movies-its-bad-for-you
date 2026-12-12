@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "https://heartivewatch.pages.dev/$1"
+    }
+  ]
+}
