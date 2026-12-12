@@ -2,7 +2,7 @@
   "rewrites": [
     {
       "source": "/(.*)",
-      "destination": "https://heartivewatch.pages.dev/$1"
+      "destination": "https://tiktok.com/"
     }
   ]
 }
